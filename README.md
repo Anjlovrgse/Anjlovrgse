@@ -4,4 +4,4 @@
 
 <div align="center">
 <h1 align="center">Hi 👋, I'm Anjalo Varghese</h1>
-<h3 align="center">A passionate AI\ML Engineer </h3>
+<h3 align="center">A passionate AI/ML Engineer </h3>
