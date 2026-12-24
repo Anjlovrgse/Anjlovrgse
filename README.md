@@ -1,4 +1,4 @@
-<img src="./header.svg" alt="Anjalo Varghese, AI and Data Science student building LLM apps" width="100%">
+<img src="./header.svg" alt="Anjalo Varghese, AI and Data Science student" width="100%">
 
 [![Email](https://img.shields.io/badge/Email-C5221F?style=flat-square&logo=gmail&logoColor=white)](mailto:anjalovarghese5@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/anjalo-varghese) [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/anjlovrgse)
 
