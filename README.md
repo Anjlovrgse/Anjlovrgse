@@ -4,7 +4,6 @@
 
 I'm a final-year B.Tech student in AI and Data Science. I build applications around language models: retrieval, agents and the APIs that serve them. I also design interfaces in Figma and Photoshop.
 
-**Now building:** CampusNexus, my final-year project. It is a multi-agent campus assistant that uses Google ADK, MCP and the A2A protocol to answer student questions with sources.
 
 ## Projects
 
